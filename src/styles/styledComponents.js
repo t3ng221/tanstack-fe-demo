@@ -18,9 +18,9 @@ export const LoadingContainer = styled.div`
   align-items: center;
   justify-content: center;
   padding: 48px;
-  background: linear-gradient(135deg, #eff6ff 0%, #e0e7ff 100%);
+  background: linear-gradient(135deg, #F7BCAA 0%, #FFAC51 100%);
   border-radius: 16px;
-  border: 2px solid #bfdbfe;
+  border: 2px solid #FFAC51;
 `;
 
 export const Spinner = styled.div`
@@ -28,14 +28,14 @@ export const Spinner = styled.div`
   border-radius: 50%;
   height: 64px;
   width: 64px;
-  border: 4px solid #bfdbfe;
-  border-top-color: #2563eb;
+  border: 4px solid #F7BCAA;
+  border-top-color: #027C89;
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
 `;
 
 export const LoadingText = styled.p`
   margin-top: 16px;
-  color: #2563eb;
+  color: #027C89;
   font-weight: 600;
 `;
 
@@ -80,15 +80,15 @@ export const StatusBadgeStyled = styled.span`
   ${props => {
     const colors = {
       loading: `
-        background: linear-gradient(90deg, #fef3c7 0%, #fde68a 100%);
+        background: linear-gradient(90deg, #FFAC51 0%, #F7BCAA 100%);
         color: #78350f;
-        border-color: #fbbf24;
+        border-color: #FFAC51;
         box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
       `,
       success: `
-        background: linear-gradient(90deg, #d1fae5 0%, #a7f3d0 100%);
-        color: #065f46;
-        border-color: #34d399;
+        background: linear-gradient(90deg, #027C89 0%, #038799 100%);
+        color: #ffffff;
+        border-color: #027C89;
         box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
       `,
       error: `
@@ -110,7 +110,7 @@ export const StatusBadgeStyled = styled.span`
 
 export const CardStyled = styled.div`
   background: white;
-  border: 2px solid #e5e7eb;
+  border: 2px solid #FFAC51;
   border-radius: 12px;
   padding: 24px;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
@@ -222,30 +222,30 @@ export const CodeTitle = styled.div`
 
 // DemoSection styled components
 export const SectionContainer = styled.div`
-  background: linear-gradient(135deg, #f9fafb 0%, #ffffff 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #F7BCAA 100%);
   border-radius: 16px;
   box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
   padding: 32px;
   margin-bottom: 24px;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #FFAC51;
 `;
 
 export const Header = styled.div`
   margin-bottom: 24px;
   padding-bottom: 16px;
-  border-bottom: 2px solid #e5e7eb;
+  border-bottom: 2px solid #FFAC51;
 `;
 
 export const Title = styled.h2`
   font-size: 1.875rem;
   font-weight: bold;
-  color: #111827;
+  color: #027C89;
   margin-bottom: 8px;
 `;
 
 export const Description = styled.p`
   font-size: 1.125rem;
-  color: #4b5563;
+  color: #374151;
 `;
 
 export const Content = styled.div`
@@ -261,7 +261,7 @@ export const CodeContainer = styled.div`
 
 // Navigation styled components
 export const NavContainer = styled.nav`
-  background: linear-gradient(90deg, #2563eb 0%, #9333ea 50%, #ec4899 100%);
+  background: linear-gradient(90deg, #027C89 0%, #FFAC51 50%, #F7BCAA 100%);
   color: white;
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
   position: sticky;
@@ -336,9 +336,9 @@ export const StyledTabButton = styled.button`
   transition: all 0.2s;
   transform: scale(${props => props.$isActive ? '1.05' : '1'});
   background: ${props => props.$isActive ? 'white' : 'rgba(255, 255, 255, 0.1)'};
-  color: ${props => props.$isActive ? '#2563eb' : 'white'};
+  color: ${props => props.$isActive ? '#027C89' : 'white'};
   box-shadow: ${props => props.$isActive ? '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)' : 'none'};
-  border: 2px solid ${props => props.$isActive ? '#93c5fd' : 'rgba(255, 255, 255, 0.2)'};
+  border: 2px solid ${props => props.$isActive ? '#FFAC51' : 'rgba(255, 255, 255, 0.2)'};
   border-radius: 12px;
   backdrop-filter: blur(8px);
   cursor: pointer;
@@ -365,8 +365,8 @@ export const StyledTabButton = styled.button`
 
 
 export const CombinedPowerCard = styled.div`
-  background: linear-gradient(90deg, #d1fae5 0%, #99f6e4 50%, #a5f3fc 100%);
-  border: 3px solid #34d399;
+  background: linear-gradient(90deg, #F7BCAA 0%, #FFAC51 50%, #027C89 100%);
+  border: 3px solid #027C89;
   border-radius: 16px;
   padding: 32px;
   margin-bottom: 32px;
@@ -374,8 +374,8 @@ export const CombinedPowerCard = styled.div`
 `;
 
 export const DecisionTreeCard = styled.div`
-  background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%);
-  border: 3px solid #9ca3af;
+  background: linear-gradient(135deg, #ffffff 0%, #F7BCAA 100%);
+  border: 3px solid #027C89;
   border-radius: 16px;
   padding: 32px;
   box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
@@ -384,7 +384,7 @@ export const DecisionTreeCard = styled.div`
 export const DecisionTitle = styled.h3`
   font-size: 1.5rem;
   font-weight: bold;
-  color: #111827;
+  color: #027C89;
   margin-bottom: 24px;
   display: flex;
   align-items: center;

@@ -79,7 +79,7 @@ function App() {
   return (
     <StyledLayout>
       <Header style={{ 
-        background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+        background: 'linear-gradient(135deg, #027C89 0%, #FFAC51 100%)',
         padding: '0 50px',
         boxShadow: '0 2px 8px rgba(0,0,0,0.15)'
       }}>
@@ -101,12 +101,44 @@ function App() {
             marginBottom: 24,
             fontWeight: 600
           }}
+          tabBarGutter={12}
+          className="tanstack-tabs"
         />
+        <style>{`
+          .tanstack-tabs .ant-tabs-tab {
+            border-color: #e5e7eb !important;
+            border-radius: 12px !important;
+            transition: all 0.3s ease;
+          }
+          
+          .tanstack-tabs .ant-tabs-tab:hover {
+            color: #027C89 !important;
+            border-color: #FFAC51 !important;
+          }
+          
+          .tanstack-tabs .ant-tabs-tab-active {
+            background: linear-gradient(135deg, #027C89 0%, #FFAC51 100%) !important;
+            border-color: #027C89 !important;
+            border-radius: 12px !important;
+          }
+          
+          .tanstack-tabs .ant-tabs-tab-active .ant-tabs-tab-btn {
+            color: #fff !important;
+          }
+          
+          .tanstack-tabs .ant-tabs-tab-active .ant-tabs-tab-btn:hover {
+            color: #fff !important;
+          }
+          
+          .tanstack-tabs .ant-tabs-tab-active .anticon {
+            color: #fff !important;
+          }
+        `}</style>
       </Content>
 
       <Footer style={{ 
         textAlign: 'center', 
-        background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+        background: 'linear-gradient(135deg, #027C89 0%, #FFAC51 100%)',
         color: '#fff'
       }}>
       </Footer>

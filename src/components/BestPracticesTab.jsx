@@ -27,19 +27,19 @@ export default function BestPracticesTab() {
       <GridContainer>
         {/* TanStack Query */}
         <ComparisonCard 
-          gradient="linear-gradient(135deg, #dbeafe 0%, #bfdbfe 50%, #dbeafe 100%)"
-          borderColor="#60a5fa"
+          gradient="linear-gradient(135deg, #E6F7F8 0%, #B3E5EA 50%, #E6F7F8 100%)"
+          borderColor="#027C89"
         >
           <CardHeader>
             <IconLarge>🌐</IconLarge>
             <div>
-              <CardTitle color="#1e3a8a">TanStack Query</CardTitle>
-              <CardSubtitle color="#1e40af">Server State Management</CardSubtitle>
+              <CardTitle color="#027C89">TanStack Query</CardTitle>
+              <CardSubtitle color="#035F6A">Server State Management</CardSubtitle>
             </div>
           </CardHeader>
 
           <ContentSection>
-            <WhiteBox borderColor="#93c5fd">
+            <WhiteBox borderColor="#027C89">
               <BoxTitle>✅ Use For:</BoxTitle>
               <StyledList>
                 <li>• API data fetching</li>
@@ -55,19 +55,19 @@ export default function BestPracticesTab() {
 
         {/* Zustand */}
         <ComparisonCard 
-          gradient="linear-gradient(135deg, #e9d5ff 0%, #d8b4fe 50%, #e9d5ff 100%)"
-          borderColor="#a855f7"
+          gradient="linear-gradient(135deg, #FFF4E6 0%, #FFDDAA 50%, #FFF4E6 100%)"
+          borderColor="#FFAC51"
         >
           <CardHeader>
             <IconLarge>🎨</IconLarge>
             <div>
-              <CardTitle color="#581c87">Zustand</CardTitle>
-              <CardSubtitle color="#6b21a8">Client State Management</CardSubtitle>
+              <CardTitle color="#D68A2E">Zustand</CardTitle>
+              <CardSubtitle color="#B8751F">Client State Management</CardSubtitle>
             </div>
           </CardHeader>
 
           <ContentSection>
-            <WhiteBox borderColor="#c084fc">
+            <WhiteBox borderColor="#FFAC51">
               <BoxTitle>✅ Use For:</BoxTitle>
               <StyledList>
                 <li>• UI state (modals, theme)</li>
@@ -92,27 +92,27 @@ export default function BestPracticesTab() {
 
         <DecisionList>
           <DecisionItem 
-            gradient="linear-gradient(90deg, #dbeafe 0%, #bfdbfe 100%)"
-            borderColor="#2563eb"
+            gradient="linear-gradient(90deg, #E6F7F8 0%, #B3E5EA 100%)"
+            borderColor="#027C89"
           >
             <DecisionIcon>❓</DecisionIcon>
             <DecisionContent>
               <DecisionQuestion>Does it come from an API?</DecisionQuestion>
               <DecisionAnswer>
-                → Use <Highlight color="#1d4ed8" bg="#bfdbfe">TanStack Query</Highlight>
+                → Use <Highlight color="#027C89" bg="#B3E5EA">TanStack Query</Highlight>
               </DecisionAnswer>
             </DecisionContent>
           </DecisionItem>
 
           <DecisionItem 
-            gradient="linear-gradient(90deg, #e9d5ff 0%, #d8b4fe 100%)"
-            borderColor="#9333ea"
+            gradient="linear-gradient(90deg, #FFF4E6 0%, #FFDDAA 100%)"
+            borderColor="#FFAC51"
           >
             <DecisionIcon>❓</DecisionIcon>
             <DecisionContent>
               <DecisionQuestion>Is it local UI state?</DecisionQuestion>
               <DecisionAnswer>
-                → Use <Highlight color="#7e22ce" bg="#d8b4fe">Zustand</Highlight>
+                → Use <Highlight color="#D68A2E" bg="#FFDDAA">Zustand</Highlight>
               </DecisionAnswer>
             </DecisionContent>
           </DecisionItem>
@@ -129,8 +129,8 @@ export default function BestPracticesTab() {
           </DecisionItem>
 
           <DecisionItem 
-            gradient="linear-gradient(90deg, #d1fae5 0%, #a7f3d0 100%)"
-            borderColor="#16a34a"
+            gradient="linear-gradient(90deg, #F7BCAA 0%, #FFDDAA 100%)"
+            borderColor="#FFAC51"
           >
             <DecisionIcon>💡</DecisionIcon>
             <DecisionContent>

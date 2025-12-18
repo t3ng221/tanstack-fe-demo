@@ -129,7 +129,7 @@ export default function MutationCancelTab() {
               loading={createPostMutation.isPending}
               disabled={!postTitle.trim()}
               style={{ 
-                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                background: 'linear-gradient(135deg, #027C89 0%, #FFAC51 100%)',
                 border: 'none'
               }}
             >

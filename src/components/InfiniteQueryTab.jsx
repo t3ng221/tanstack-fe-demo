@@ -33,7 +33,7 @@ export default function InfiniteQueryTab() {
             <Statistic
               title="Posts Loaded"
               value={totalPosts}
-              valueStyle={{ color: '#722ed1' }}
+              valueStyle={{ color: '#027C89' }}
               prefix="📝"
             />
           </Card>
@@ -43,7 +43,7 @@ export default function InfiniteQueryTab() {
             <Statistic
               title="Pages Fetched"
               value={data?.pages?.length || 0}
-              valueStyle={{ color: '#1890ff' }}
+              valueStyle={{ color: '#FFAC51' }}
               prefix="📄"
             />
           </Card>
@@ -79,7 +79,7 @@ export default function InfiniteQueryTab() {
                       <div style={{
                         width: 50,
                         height: 50,
-                        background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                        background: 'linear-gradient(135deg, #027C89 0%, #FFAC51 100%)',
                         borderRadius: 8,
                         display: 'flex',
                         alignItems: 'center',
@@ -110,7 +110,7 @@ export default function InfiniteQueryTab() {
                 onClick={() => fetchNextPage()}
                 loading={isFetchingNextPage}
                 style={{ 
-                  background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                  background: 'linear-gradient(135deg, #027C89 0%, #FFAC51 100%)',
                   border: 'none',
                   height: 48,
                   paddingInline: 40,

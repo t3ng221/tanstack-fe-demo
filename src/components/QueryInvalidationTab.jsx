@@ -59,7 +59,7 @@ export default function QueryInvalidationTab() {
               loading={isFetching}
               size="large"
               style={{ 
-                background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                background: 'linear-gradient(135deg, #027C89 0%, #FFAC51 100%)',
                 border: 'none'
               }}
             >
@@ -126,7 +126,7 @@ export default function QueryInvalidationTab() {
                     <div style={{
                       width: 50,
                       height: 50,
-                      background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+                      background: 'linear-gradient(135deg, #027C89 0%, #FFAC51 100%)',
                       borderRadius: '50%',
                       display: 'flex',
                       alignItems: 'center',

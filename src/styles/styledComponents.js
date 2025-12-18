@@ -121,128 +121,6 @@ export const CardStyled = styled.div`
   }
 `;
 
-export const ButtonStyled = styled.button`
-  padding: 12px 24px;
-  border-radius: 12px;
-  font-weight: bold;
-  transition: all 0.2s;
-  transform: scale(1);
-  cursor: pointer;
-  border: 2px solid;
-
-  ${props => {
-    const variants = {
-      primary: `
-        background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%);
-        color: white;
-        border-color: #2563eb;
-        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-
-        &:hover:not(:disabled) {
-          background: linear-gradient(90deg, #2563eb 0%, #1d4ed8 100%);
-          box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-        }
-      `,
-      secondary: `
-        background: linear-gradient(90deg, #e5e7eb 0%, #d1d5db 100%);
-        color: #1f2937;
-        border-color: #9ca3af;
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-
-        &:hover:not(:disabled) {
-          background: linear-gradient(90deg, #d1d5db 0%, #9ca3af 100%);
-          box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-        }
-      `,
-      danger: `
-        background: linear-gradient(90deg, #ef4444 0%, #dc2626 100%);
-        color: white;
-        border-color: #dc2626;
-        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-
-        &:hover:not(:disabled) {
-          background: linear-gradient(90deg, #dc2626 0%, #b91c1c 100%);
-          box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-        }
-      `,
-      success: `
-        background: linear-gradient(90deg, #10b981 0%, #059669 100%);
-        color: white;
-        border-color: #059669;
-        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-
-        &:hover:not(:disabled) {
-          background: linear-gradient(90deg, #059669 0%, #047857 100%);
-          box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-        }
-      `,
-    };
-    return variants[props.$variant] || variants.primary;
-  }}
-
-  &:hover:not(:disabled) {
-    transform: scale(1.05);
-  }
-
-  &:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-  }
-`;
-
-export const InfoBoxStyled = styled.div`
-  border: 2px solid;
-  border-radius: 12px;
-  padding: 24px;
-  margin-bottom: 24px;
-
-  ${props => {
-    const types = {
-      info: `
-        background: linear-gradient(90deg, #eff6ff 0%, #dbeafe 100%);
-        border-color: #93c5fd;
-        color: #1e3a8a;
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-      `,
-      warning: `
-        background: linear-gradient(90deg, #fefce8 0%, #fef9c3 100%);
-        border-color: #fde047;
-        color: #713f12;
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-      `,
-      success: `
-        background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);
-        border-color: #86efac;
-        color: #14532d;
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-      `,
-      tip: `
-        background: linear-gradient(90deg, #faf5ff 0%, #f3e8ff 100%);
-        border-color: #d8b4fe;
-        color: #581c87;
-        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-      `,
-    };
-    return types[props.$type] || types.info;
-  }}
-`;
-
-export const InfoBoxContent = styled.div`
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-
-  span {
-    font-size: 1.875rem;
-  }
-
-  div {
-    flex: 1;
-    font-size: 0.875rem;
-    font-weight: 500;
-    line-height: 1.6;
-  }
-`;
 
 // BestPracticesDemo styled components
 export const GridContainer = styled.div`
@@ -378,37 +256,8 @@ export const CodeContainer = styled.div`
   margin-top: 24px;
 `;
 
-export const ShowCodeButton = styled.button`
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background-color: #1f2937;
-  color: white;
-  padding: 8px 16px;
-  border-radius: 8px;
-  font-weight: 500;
-  font-size: 0.875rem;
-  transition: background-color 0.2s;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-  border: none;
-  cursor: pointer;
 
-  &:hover {
-    background-color: #111827;
-  }
-`;
 
-export const CodeBlock = styled.pre`
-  margin-top: 12px;
-  background-color: #111827;
-  color: #4ade80;
-  padding: 20px;
-  border-radius: 12px;
-  overflow-x: auto;
-  font-size: 0.875rem;
-  border: 2px solid #374151;
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-`;
 
 // Navigation styled components
 export const NavContainer = styled.nav`
@@ -512,12 +361,8 @@ export const StyledTabButton = styled.button`
   }
 `;
 
-// BestPracticesDemo additional styled components
-export const CodePre = styled.pre`
-  font-size: 0.875rem;
-  overflow-x: auto;
-  margin: 0;
-`;
+
+
 
 export const CombinedPowerCard = styled.div`
   background: linear-gradient(90deg, #d1fae5 0%, #99f6e4 50%, #a5f3fc 100%);

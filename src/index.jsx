@@ -10,9 +10,9 @@ import './index.css';
 const queryClient = new QueryClient({
   defaultOptions: {
     queries: {
-      refetchOnWindowFocus: false, // Disable auto-refetch on window focus for demo
-      retry: 1, // Retry failed requests once
-      staleTime: 5 * 60 * 1000, // Data stays fresh for 5 minutes
+      refetchOnWindowFocus: false, 
+      retry: 1, 
+      staleTime: 5 * 60 * 1000, 
     },
   },
 });

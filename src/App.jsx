@@ -11,6 +11,7 @@ import BestPracticesTab from './components/BestPracticesTab';
 import InfiniteQueryTab from './components/InfiniteQueryTab';
 import MutationCancelTab from './components/MutationCancelTab';
 import OptimisticUpdatesTab from './components/OptimisticUpdatesTab';
+import PaginatedQueryTab from './components/PaginatedQueryTab';
 import QueryInvalidationTab from './components/QueryInvalidationTab';
 import { StyledLayout } from './styles/styledComponents';
 
@@ -30,7 +31,15 @@ function App() {
       children: <InfiniteQueryTab />,
     },
     {
-      key: '2',
+      key:'2',
+      label:(
+        <span>
+          <PaginatedQueryTab/> Paginated Query
+        </span>
+      )
+    },
+    {
+      key: '3',
       label: (
         <span>
           <ReloadOutlined /> Query Invalidation
@@ -39,7 +48,7 @@ function App() {
       children: <QueryInvalidationTab />,
     },
     {
-      key: '3',
+      key: '4',
       label: (
         <span>
           <ThunderboltOutlined /> Optimistic Updates
@@ -48,7 +57,7 @@ function App() {
       children: <OptimisticUpdatesTab />,
     },
     {
-      key: '4',
+      key: '5',
       label: (
         <span>
           <StopOutlined /> Mutation Cancellation
@@ -57,7 +66,7 @@ function App() {
       children: <MutationCancelTab />,
     },
     {
-      key: '5',
+      key: '6',
       label: (
         <span>
           <BookOutlined /> Best Practices

@@ -5,8 +5,9 @@ import { useDeletePostMutation, useGetPostsQuery } from '../services/hooks';
 
 const { Title, Paragraph, Text } = Typography;
 
-export default function OptimisticUpdatesDemo() {
+export default function OptimisticUpdatesTab() {
   const queryClient = useQueryClient();
+
   const queryKey = ['posts', 'list', { page: 1, limit: 6 }];
 
   const { data: posts, isLoading, error } = useGetPostsQuery({ page: 1, limit: 6 });
@@ -15,6 +16,7 @@ export default function OptimisticUpdatesDemo() {
     onMutate: async (postId) => {
       await queryClient.cancelQueries({ queryKey });
       const previousPosts = queryClient.getQueryData(queryKey);
+
       queryClient.setQueryData(queryKey, (old) =>
         old ? old.filter((post) => post.id !== postId) : []
       );
@@ -27,7 +29,6 @@ export default function OptimisticUpdatesDemo() {
       queryClient.invalidateQueries({ queryKey: ['posts', 'list'] });
     },
   });
-
 
   const handleDelete = (postId) => {
     deletePostMutation.mutate(postId);

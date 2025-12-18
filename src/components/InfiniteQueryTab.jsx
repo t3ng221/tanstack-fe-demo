@@ -4,7 +4,7 @@ import { useGetInfinitePostsQuery } from '../services/hooks';
 
 const { Title, Paragraph, Text } = Typography;
 
-export default function InfiniteQueryDemo() {
+export default function InfiniteQueryTab() {
   const {
     data,
     error,

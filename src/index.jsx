@@ -5,7 +5,6 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
 import './index.css';
-import reportWebVitals from './reportWebVitals';
 
 // Create a QueryClient instance with default configuration
 const queryClient = new QueryClient({
@@ -28,4 +27,3 @@ root.render(
   </React.StrictMode>
 );
 
-reportWebVitals();

@@ -7,16 +7,16 @@ import {
   ThunderboltOutlined
 } from '@ant-design/icons';
 import { Layout, Space, Tabs, Typography } from 'antd';
-import BestPracticesDemo from './components/BestPracticesDemo';
-import InfiniteQueryDemo from './components/InfiniteQueryDemo';
-import MutationCancellationDemo from './components/MutationCancellationDemo';
-import OptimisticUpdatesDemo from './components/OptimisticUpdatesDemo';
-import QueryInvalidationDemo from './components/QueryInvalidationDemo';
+import BestPracticesTab from './components/BestPracticesTab';
+import InfiniteQueryTab from './components/InfiniteQueryTab';
+import MutationCancelTab from './components/MutationCancelTab';
+import OptimisticUpdatesTab from './components/OptimisticUpdatesTab';
+import QueryInvalidationTab from './components/QueryInvalidationTab';
 import { StyledLayout } from './styles/styledComponents';
 
 
 const { Header, Content, Footer } = Layout;
-const { Title, Text, Link } = Typography;
+const { Title } = Typography;
 
 function App() {
   const items = [
@@ -27,7 +27,7 @@ function App() {
           <RetweetOutlined /> Infinite Query
         </span>
       ),
-      children: <InfiniteQueryDemo />,
+      children: <InfiniteQueryTab />,
     },
     {
       key: '2',
@@ -36,7 +36,7 @@ function App() {
           <ReloadOutlined /> Query Invalidation
         </span>
       ),
-      children: <QueryInvalidationDemo />,
+      children: <QueryInvalidationTab />,
     },
     {
       key: '3',
@@ -45,7 +45,7 @@ function App() {
           <ThunderboltOutlined /> Optimistic Updates
         </span>
       ),
-      children: <OptimisticUpdatesDemo />,
+      children: <OptimisticUpdatesTab />,
     },
     {
       key: '4',
@@ -54,7 +54,7 @@ function App() {
           <StopOutlined /> Mutation Cancellation
         </span>
       ),
-      children: <MutationCancellationDemo />,
+      children: <MutationCancelTab />,
     },
     {
       key: '5',
@@ -63,7 +63,7 @@ function App() {
           <BookOutlined /> Best Practices
         </span>
       ),
-      children: <BestPracticesDemo />,
+      children: <BestPracticesTab />,
     },
   ];
 

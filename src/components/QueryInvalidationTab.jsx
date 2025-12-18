@@ -6,7 +6,7 @@ import { useCreatePostMutation, useGetPostsQuery } from '../services/hooks';
 
 const { Title, Paragraph, Text } = Typography;
 
-export default function QueryInvalidationDemo() {
+export default function QueryInvalidationTab() {
   const [newPostTitle, setNewPostTitle] = useState('');
 
   const queryClient = useQueryClient();
@@ -25,8 +25,6 @@ export default function QueryInvalidationDemo() {
     },
   });
 
-
-
   const handleCreatePost = () => {
     if (!newPostTitle.trim()) return;
 
@@ -35,9 +33,6 @@ export default function QueryInvalidationDemo() {
       body: 'Demo post body',
     });
   };
-
-
-
 
   return (
     <div>

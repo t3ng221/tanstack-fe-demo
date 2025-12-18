@@ -19,15 +19,10 @@ import {
   StyledList,
   WhiteBox
 } from '../styles/styledComponents';
-import DemoSection from './DemoSection';
 
-export default function BestPracticesDemo() {
+export default function BestPracticesTab() {
   return (
-    <DemoSection
-      title="🎯 Best Practices"
-      description="When to use what?"
-   
-    >
+    <div>
       {/* Quick Comparison */}
       <GridContainer>
         {/* TanStack Query */}
@@ -146,7 +141,7 @@ export default function BestPracticesDemo() {
         </DecisionList>
       </DecisionTreeCard>
 
-    </DemoSection>
+    </div>
   );
 }
 

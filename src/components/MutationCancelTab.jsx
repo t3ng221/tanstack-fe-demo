@@ -7,7 +7,7 @@ import http from '../services/http';
 
 const { Title, Text } = Typography;
 
-export default function MutationCancellationDemo() {
+export default function MutationCancelTab() {
   const [postTitle, setPostTitle] = useState('');
   const [simulateSlowRequest, setSimulateSlowRequest] = useState(true);
   const [logs, setLogs] = useState([]);

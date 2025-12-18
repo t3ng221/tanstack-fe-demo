@@ -12,13 +12,7 @@ const http = axios.create({
   baseURL: baseApiUrl,
 });
 
-// Request interceptor - Add delays for demo purposes
-http.interceptors.request.use(config => {
-  config.metadata = { startTime: new Date() };
-  return config;
-});
-
-// Response interceptor - Handle errors and add delays
+// Response interceptor - add delays
 http.interceptors.response.use(
   async response => {
     const delayTime = response.config.delayTime || 800;
